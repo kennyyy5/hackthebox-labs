@@ -27,7 +27,7 @@ Timeline creation
 Contextual Analysis
 View achievement: https://labs.hackthebox.com/achievement/sherlock/2527297/632
 
-3. Meerkat:
+4. Meerkat:
 Skills Learnt
 Network packet capture analysis with Wireshark and tshark
 Zeek alert analysis
@@ -37,3 +37,7 @@ An understanding of different types of brute force attacks
 Alignment of the attack chain to MITRE ATT&CK
 View achievement: https://labs.hackthebox.com/achievement/sherlock/2527297/552
 
+
+MODULES:
+Incident Handling Process: Aligned with NIST's Computer "Security Incident Handling Guide", this module covered the incident handling process. Attention has been given to both the various involved procedures and the different stages of the incident handling process. Important key points and implementation details have been provided regarding all stages of the incident handling process.
+View Achievement: https://academy.hackthebox.com/achievement/2105670/148
